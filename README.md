@@ -2,6 +2,17 @@
 
 AgniScope is a research codebase for studying NASA VIIRS thermal detections, seasonal spatial clustering, and fixed-grid recurrence in Uttarakhand, India. The repository contains analysis code and methods documentation. It does not include source observations, derived scientific datasets, model fits, GIS projects, or dashboard data.
 
+## At a glance
+
+| Item | Details |
+| --- | --- |
+| **Region & period** | Uttarakhand, India (13 districts), 2019-2025 |
+| **Primary data source** | NASA FIRMS `VIIRS_SNPP_SP` (Standard Processing), ESA WorldCover 2021 context |
+| **Core workflow** | Boundary validation, staged acquisition, row-level QC, DBSCAN / HDBSCAN clustering, fixed-grid recurrence |
+| **Dashboard** | Six-page Streamlit application source (data bundle excluded by design) |
+| **Verification** | Synthetic-fixture pytest suite covering acquisition, spatial, clustering, recurrence, planning, and land-cover modules |
+| **Licence** | MIT (code); external data retains its own terms |
+
 ## Quick start (code and tests)
 
 The exact Conda lock in this repository is for Windows x64. On Windows, install Miniforge/Conda, then create the staging-local environment and install the scientific package and hashed dashboard dependencies:
